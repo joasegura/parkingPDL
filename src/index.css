@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+/* ── Paleta municipal — Paso de los Libres ────────────────────────────────── */
+@theme {
+  /* Tipografía */
+  --font-sans: 'Montserrat', system-ui, -apple-system, sans-serif;
+
+  /* Azul municipal (figura central del logo) */
+  --color-blue-50:  #e3f2fd;
+  --color-blue-100: #bbdefb;
+  --color-blue-200: #90caf9;
+  --color-blue-300: #64b5f6;
+  --color-blue-400: #42a5f5;
+  --color-blue-500: #2196f3;
+  --color-blue-600: #1565c0;
+  --color-blue-700: #0d47a1;
+  --color-blue-800: #0a3a8a;
+  --color-blue-900: #07296b;
+
+  /* Amarillo/Naranja municipal (figura exterior + pájaro) */
+  --color-amber-100: #fff8e1;
+  --color-amber-200: #ffecb3;
+  --color-amber-300: #ffe082;
+  --color-amber-400: #ffca28;
+  --color-amber-500: #ffa726;
+  --color-amber-600: #fb8c00;
+  --color-amber-700: #e65100;
+  --color-amber-800: #bf360c;
+
+  /* Verde municipal */
+  --color-emerald-50:  #e8f5e9;
+  --color-emerald-100: #c8e6c9;
+  --color-emerald-200: #a5d6a7;
+  --color-emerald-300: #81c784;
+  --color-emerald-400: #66bb6a;
+  --color-emerald-500: #4caf50;
+  --color-emerald-600: #43a047;
+  --color-emerald-700: #388e3c;
+  --color-emerald-800: #2e7d32;
+
+  /* Violeta/Magenta municipal */
+  --color-violet-50:  #f3e5f5;
+  --color-violet-100: #e1bee7;
+  --color-violet-200: #ce93d8;
+  --color-violet-400: #ab47bc;
+  --color-violet-500: #9c27b0;
+  --color-violet-600: #8e24aa;
+  --color-violet-700: #6a1b9a;
+  --color-violet-800: #4a148c;
+
+  /* Rojo/Naranja municipal (figura derecha) */
+  --color-red-400: #ef5350;
+  --color-red-500: #f44336;
+  --color-red-600: #e53935;
+  --color-red-700: #c62828;
+}
+
+/* ── Base ─────────────────────────────────────────────────────────────────── */
+:root {
+  --shadow-card:  0 1px 3px 0 rgb(0 0 0 / 0.07), 0 1px 2px -1px rgb(0 0 0 / 0.07);
+  --shadow-md:    0 4px 12px 0 rgb(0 0 0 / 0.08), 0 2px 4px -1px rgb(0 0 0 / 0.06);
+  --shadow-lg:    0 8px 24px 0 rgb(0 0 0 / 0.10), 0 4px 8px -2px rgb(0 0 0 / 0.08);
+  --shadow-blue:  0 4px 14px 0 rgb(21 101 192 / 0.30);
+  --shadow-green: 0 4px 14px 0 rgb(67 160 71 / 0.25);
+  --shadow-amber: 0 4px 14px 0 rgb(255 167 38 / 0.28);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #f8fafc;
+  color: #0f172a;
+  min-height: 100vh;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+/* Focus */
+:focus-visible {
+  outline: 2px solid #1565c0;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Tables */
+th, td { vertical-align: middle; }
+
+/* Numeric */
+.tabular-nums { font-variant-numeric: tabular-nums; }
+
+/* Number inputs — hide spinners */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; }
+input[type="number"] { -moz-appearance: textfield; }

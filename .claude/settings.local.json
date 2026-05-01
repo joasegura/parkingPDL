@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(printf '\\\\n')",
+      "Bash(cp -r /c/Users/Atom/Desktop/municipalidad_parking/temp_scaffold/. /c/Users/Atom/Desktop/municipalidad_parking/)",
+      "Bash(rm -rf /c/Users/Atom/Desktop/municipalidad_parking/temp_scaffold)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173/)",
+      "Bash(pkill -f \"vite --port 5173\")",
+      "WebFetch(domain:pasodeloslibres.gob.ar)"
+    ]
+  }
+}
